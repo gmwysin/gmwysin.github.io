@@ -1,0 +1,204 @@
+<HTML>
+<HEAD>
+<TITLE> Gary Wysin, Condensed Matter Physics, Kansas State University </TITLE>
+</HEAD>
+
+<BODY BGCOLOR=#101055  TEXT=#00BAFF LINK=#FF0000 VLINK=#5FA5A6 ALINK=#00FFFF >
+<CENTER>
+
+<H2> Gary Wysin, Condensed Matter Physics <BR>
+ Magnetism Theory and Simulation      </H2>
+
+<img align=bottom src="pics/gw4.gif"> <P>
+
+Konza Prairie, July 1995.  <P>
+      
+	309 Cardwell Hall, 
+	Department of Physics,
+	Kansas State University,
+	Manhattan KS 66506-2601, USA. <BR>
+	(785) 532-1628 / FAX: (785) 532-6806  <BR>
+
+</CENTER> <P>
+
+
+Congratulations, however you did it, you found me!   If you are interested in
+theoretical physics, or in making computer simulations in physics, or just 
+want to know what I am doing, this is a good place to start.<P>   
+
+There's an interesting world of magnetism, from the very applied, such as all
+those MegaBytes of magnetic disk storage you are now using, to the very abstract, which
+includes <EM>solitons</EM> and <EM>vortices</EM>.   I use a combination of mathematical physics, 
+statistical physics, solid state physics, quantum mechanics, and common sense to figure out how 
+to get computers to calculate what I want to know about various magnetic materials.
+It is all based on models of interacting <DFN>spins</DFN> on a lattice, 
+which are the microscopic magnetic moments (arrows) that can cooperate to 
+form what we see in magnetized objects, usually by all trying to be parallel.<P>   
+
+<H3> What I do in physics: </H3>
+
+<H2> Teaching: </H2>
+
+<DL>
+
+<DT> <A href="PWI/index.html">Physical World I 101</A>
+<DD> Go here to see Review Questions and Problems
+and other Physical World I information.
+
+<DT> <A href="astro/index.html">Descriptive Astronomy 191</A>
+<DD> Go here to see Review Questions and Problems
+and other Astronomy information.
+
+<DT> <A href="EPI/index.htm">Engineering Physics I Recitation 213</A>
+<DD> Go here to see my scribblings of solved EPI physics problems,
+and other EPI information.
+
+<DT> <A href="EPII/index.htm">Engineering Physics II Recitation 214</A>
+<DD> Go here to see my scribblings of solved EPII physics problems,
+and other EPII information.
+
+<DT> <A href="AQM/index.htm">Applied Quantum Mechanics 709</A>
+<DD> Go here to see my lecture notes and other information.
+
+<DT> <A href="MathMethods/index.htm">Mathematical Methods for Physicists 801</A>
+<DD> You know what to do.
+
+<DT> <A href="QM-I/index.html">Quantum Mechanics 811</A>
+<DD> Just click it.
+
+</DL>
+
+<HR>
+
+<H2> Research: </H2>
+Some short descriptions of recent work.
+<img align=right src="vortexmodes/fmvort.gif">
+
+<DL>
+<DT> <A href="jobs.html"> Research Jobs Available </A>
+<DD> Current opportunities in semicondutor physics theory in
+my group.
+
+<DT> <A href="topics.htm">Physics Research Topics</A>
+<DD> Some of the physics problems I've worked on, concerning vortices,
+domain walls, fine magnetic particles, and their hysteresis.
+
+<DT> <A href="methods.htm">Computational Techniques and Simulations</A>
+<DD> How some of the calculations are done, including Monte Carlo,
+Spin Dynamics, and Numerical Diagonalization.
+
+<DT> <A href="vortexmodes">Vortex-Spinwave Scattering Results</A>
+<DD> Some technical notes on my calculations of the spectrum of
+spinwaves in the presence of a magnetic vortex in two dimensions.
+
+<DT> <A href="Quantum">Notes on Numerical Quantum Mechanics</A>
+<DD> Some technical notes on recent Quantum Monte Carlo methods 
+for spin models.
+
+<DT> <A href="papers.htm">Publications</A>
+<DD> My recent and not so recent papers, proceedings articles, and zipped RevTex preprints.
+
+<DT> <A href="funding.htm">Current and Recent Funding</A>
+<DD> My thanks to NSF, NSF-EpsCoR, NAS/NRC,  CNPq and FAPEMIG for their support.
+
+</DL>
+
+<HR>
+<H2> C/X11-Programming </H2>
+Some programs I wrote related to research and teaching.
+You'll need a c-compiler, UNIX and X11 libraries to compile and run them.
+
+<DL>
+<DT> <A href="xgrph00.zip">xgrph00.zip: A UNIX X11 xy-plotting program. </A>
+
+<DD> A UNIX c-program that quickly opens a window and draws plots of xy data
+from data files given to it.  It's a fast alternative to using gnuplot or
+xvgr/xmgr.  For Sun-Solaris executable, hold down "shift" and click --> <A href="xgrph">xgrph. </A>
+For a sample data file, click --> <A href="sample_data"> sample_data </A>.
+If you use it and find bugs please report them to me at wysin@phys.ksu.edu.
+
+<P>
+<DD> <img align=center src="xgrph.gif">
+<DD> Typical graph drawn by xgrph with data for multiple curves inputted from
+several files.
+<P>
+
+<DT> <A href="xorbit.c">xorbit.c: A Planetary Orbit Simulation Program</A>
+<DD> A UNIX c-program that gives graphical demonstration of elliptical 
+planetary orbits. For Sun-Solaris executable, hold down "shift" and click --> 
+ <A href="xorbit">xorbit. </A>
+
+<DT> <A href="gas2d.zip">gas2d.zip: A 2-Dimensional Gas Simulation Program</A>
+<DD> A UNIX c-program that simulates motion and collisions of a mixture of
+2D balls, with gravity, time-reversal, and average kinetic energy measurement.
+(Under construction). For Sun-Solaris executable, hold down "shift" and click --> 
+<A href="gas2d">gas2d. </A>
+
+<DT> <A href="xmc.zip">xmc.zip: A Monte Carlo and Spin Dynamics Simulation Program</A>
+ <DD> A UNIX c-program that demonstrates how the spins in a magnet move around
+under the influence of temperature only (xmc) or under temperature and time (xmd).  
+For Sun-Solaris executables, hold down "shift" and click --> 
+<A href="xmc">xmc (Monte Carlo only), </A> or click -->
+<A href="xmd">xmd (Monte Carlo with spin dynamics). </A>
+
+</DL>
+
+<HR>
+<H2> Other Activities: </H2>
+<DL>
+
+<DT> <a href="http://www.phys.ksu.edu/area/semiconductor/kascl/"> 
+Kansas Advanced Semiconductor Coordinated Laboratory, </a>
+<DD> Newly formed Research Center involving Physics and Engineering.
+
+<DT> <A href="http://www.css.ksu.edu/">Center for Scientific Supercomputing</A></DT>
+<DD> Where some of my calculations are being done.
+
+<DT> <A href="friends.htm">Co-workers on these projects</A></DT>
+<DD> It's a small world.  These are some of the people I visit and work with. 
+
+<DT> <A href="fotos.html">Photo album</A></DT>
+<DD> My art work.
+</DL>
+
+<HR>
+<H3> Physics Department: </H3>
+
+<DL>
+<DT> <A href="CMseminar">Spring 99 Condensed Matter Seminar schedule</A></DT>
+<DD> Fridays at 1:30 pm 119 Cardwell Hall.
+
+<DT> <A href="http://www.phys.ksu.edu/current/colls99.html">Spring 99 Physics Colloquium schedule</A></DT>
+<DD> Tuesdays at 4:30 pm 102 Cardwell Hall.
+</DL>
+
+<HR>
+
+
+<H3> Other Links At KSU: </H3>
+<UL>
+<LI><A href="http://www.ksu.ksu.edu">Kansas State University</A>
+<LI><A href="http://www.phys.ksu.edu">Physics Department</A>
+<LI><A href="http://www.phys.ksu.edu/~wysin/latex2html/manual.html">LaTeX2html Converter Manual</A>
+</UL>
+
+<hr>
+<!--#include file="junk.shtml"-->
+<hr>
+
+<hr>
+<p>
+  <i><!--#exec cgi="/cgi-bin/counter-ord"-->
+      access since 99/02/09.    </i>
+
+<HR>
+<ADDRESS> Last update: <!--#echo var="LAST_MODIFIED" -->.  <BR> email to -->
+<A href="mailto:wysin@phys.ksu.edu"> wysin@phys.ksu.edu </A> </ADDRESS>
+
+
+</BODY>
+</HTML>
+
+
+
+

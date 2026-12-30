@@ -1,0 +1,41 @@
+xmgrace tips
+
+Various useful commands for generating text in xmgrace menus.
+
+shift baseline upwards:    \v{0.6}
+shift baseline downwards:  \v{-0.4}
+reset to old baseline:     \v{}
+
+horizontal shift:          \h{1.2}
+reset shift:               \h{}
+
+change sizes:              \z{1.8}
+reset sizes:               \z{}
+
+rotate baseline 20-degrees:  \r{20}
+
+Special Characters:
+
+times (X) symbol:      \cW\C
+use upper char set:    \c
+go back to lower set:  \C
+use greek letters:     \x
+use roman letters:     \0
+use italic letters:    \1
+
+simple hbar:   h\v{0.65}\h{-0.5}\z{0.6}_\v{}\h{}\z{}
+		(has horizontal bar)
+
+better hbar:    h\v{0.7}\h{-0.2}\z{0.8}\r{30}_\r{-30}\v{-1}\h{-0.2}\z{}
+		(has bar tilted at 30-degrees)
+
+tilde over character T:   T\m{1}\h{-0.5}\v{0.6}~\M{1}
+(m{} and M{} set and return to a mark at currrent point)
+
+fraction A over B:   \v{0.7}A\N\h{-0.8}\v{0.5}__\N\v{-0.5}\h{-0.9}B\N
+(add \z{} to resize objects and change \h{} shifts for longer expressions)
+
+angle brackets < E >:   \x\ca\C E \x\cq\C
+
+start a new line of text:   \n
+
