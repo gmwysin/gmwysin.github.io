@@ -1,0 +1,123 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%BoundingBox: 0 0 500 600
+%%Title: d=2.5lam-slits.eps
+%%Creator: G. M. Wysin 
+%%Orientation: Portrait
+%%EndComments
+
+/inch {72 mul} def 
+/TR {/Times-Roman findfont 22 scalefont setfont } bind def
+/TI {/Times-Italic findfont 22 scalefont setfont } bind def
+/Sy {/Symbol findfont 24 scalefont setfont } bind def
+
+/m {moveto} bind def
+/l {lineto} bind def
+/r {rlineto} bind def
+/sl {setlinewidth} bind def
+/st {stroke} bind def
+/sg {setgray} bind def
+/sc {setrgbcolor} bind def
+/cs {closepath stroke} bind def
+/cf {closepath fill} bind def
+/co {gsave 0.6 sg cf grestore 0.0 sg cs} bind def
+/cw {gsave 1.0 sg cf grestore 0.0 sg cs} bind def
+/o {0 360 arc} bind def
+/dot {0 360 arc cf} bind def
+/rshow {dup stringwidth pop 4 -1 roll exch sub
+ 3 -1 roll moveto show} bind def
+/cntr {dup stringwidth pop 2 div 4 -1 roll exch sub
+ 3 -1 roll moveto show} bind def
+%%MyColorDefinitions:
+/wh {1 1 1 sc} def /bl {0 0 0  sc} def /sky {0.7 0.7 1.0 sc} def 
+/red {0.6 0.1 0.1 sc} def /grn {0.1 0.5 0.1  sc} def /blu {0.4 0.4 1 sc} def 
+/yl {0.4 0.9 0.9 sc} def 
+%%EndMyColorDefinitions
+
+/gs {gsave} bind def
+/gr {grestore} bind def
+/rm {rmoveto} bind def
+/arrow {50 0 rm -20  10 r 20 -10 r -20 -10 r 20  10 r  -0 0 rm -100 0 r st } bind def
+/arw {100 0 rm -20  10 r 20 -10 r -20 -10 r 20  10 r  -0 0 rm -100 0 r st } bind def
+
+% 0 inch 1.5 inch translate 
+% 0.25 0.25 scale
+
+%%Page 1 
+
+% 0.6 0.6 scale
+% 10 150 translate
+
+newpath
+1 setlinewidth 0.0 sg
+% [1 0 0.6 1 -200 0] concat
+
+/lambda 20 def
+/wid 5 def
+/ds 50 def
+/x0 100 def
+/vsize 600 def
+/y0 vsize 2 div def
+/hh y0 ds wid add 2 div sub 4 sub def
+/dy ds wid add 2 div hh add def
+
+% the slits:
+3 sl
+x0 y0 m 0 ds wid sub 2 div r 0 wid rm 0 hh r st 
+x0 y0 m 0 ds wid sub 2 div neg r 0 wid neg rm 0 hh neg r st 
+
+% the incoming waves:
+1 sl
+0.8 0 0 sc
+/shift lambda def
+4 {x0 shift sub 4 m 0 vsize 8 sub r st /shift shift lambda add def } repeat
+% x0 20 sub y0 dy sub m 0 dy dy add r st
+% x0 40 sub y0 dy sub m 0 dy dy add r st
+% x0 60 sub y0 dy sub m 0 dy dy add r st
+% x0 80 sub y0 dy sub m 0 dy dy add r st
+
+% the incoming rays:
+1 sl
+0 0 0.6 sc
+/y y0 def
+5{ 10 y m 84 0 r 40 y m gs 0.55 0.4 scale arw gr /y y lambda 4 mul add def } repeat
+/y y0 lambda 4 mul sub def
+4{ 10 y m 84 0 r 40 y m gs 0.55 0.4 scale arw gr /y y lambda 4 mul sub def } repeat
+st
+
+% a few outgoing wavefronts?
+0.8 0 0 sc
+/s1 y0 ds wid add 2 div add def
+/radius lambda def 
+25 { x0 s1 radius -89 89 arc st /radius radius lambda add def } repeat
+/s1 y0 ds wid add 2 div sub def
+/radius lambda def 
+25 { x0 s1 radius -89 89 arc st /radius radius lambda add def } repeat
+
+% A few outgoing rays:
+% 0 0.8 0 sc
+% x0 y0 m gs 40 rotate 10 0 rm 0.7 0.5 scale arw gr st
+% x0 y0 m gs 15 rotate 10 0 rm 0.7 0.5 scale arw gr st
+% x0 y0 m 10 0 rm gs 0.7 0.5 scale arw gr st
+% x0 y0 m gs -15 rotate 10 0 rm 0.7 0.5 scale arw gr st
+% x0 y0 m gs -40 rotate 10 0 rm 0.7 0.5 scale arw gr st
+
+% centerline and screen:
+bl
+1 sl 10 y0 m 440 0 r st
+3 sl 450 y0 dy sub m 0 dy dy add r st
+
+% clear area behind the screen?
+452 0 m 200 0 r 0 vsize r -200 0 r closepath 0.1 0.2 0.3 sc 1 sg fill
+
+bl TR
+% 218 110 m (centerline) show
+465 15 m (screen) gs 90 rotate show gr
+% clear area for parameters:
+110 10 m 320 10 l 320 40 l 110 40 l closepath 1 sg fill bl
+115 15 m (double slits,  d = 2.5 ) show Sy (l) show
+% 116 145 m gs 0.5 0.5 scale -30 rotate arw gr 
+% 68 44 m (lens) show
+% 63 54 m gs 0.25 0.3 scale 150 rotate arw gr 
+
+%%Trailer
+%%EOF
